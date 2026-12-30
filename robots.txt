@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://framecheck-pc-amir.amir-khan-2520.chatgpt.site/sitemap.xml
